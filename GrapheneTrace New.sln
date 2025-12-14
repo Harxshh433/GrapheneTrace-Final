@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GrapheneTrace New", "GrapheneTrace New\GrapheneTrace New.csproj", "{FC1D9CA1-0D57-4D75-BF55-7E48BBA1200F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GrapheneTrace.Tests", "GrapheneTrace.Tests\GrapheneTrace.Tests.csproj", "{DBC003A4-B67D-4192-BBB2-278953DD0E96}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FC1D9CA1-0D57-4D75-BF55-7E48BBA1200F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC1D9CA1-0D57-4D75-BF55-7E48BBA1200F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FC1D9CA1-0D57-4D75-BF55-7E48BBA1200F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FC1D9CA1-0D57-4D75-BF55-7E48BBA1200F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DBC003A4-B67D-4192-BBB2-278953DD0E96}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DBC003A4-B67D-4192-BBB2-278953DD0E96}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DBC003A4-B67D-4192-BBB2-278953DD0E96}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DBC003A4-B67D-4192-BBB2-278953DD0E96}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

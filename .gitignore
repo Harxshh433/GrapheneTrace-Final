@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Rider / JetBrains
+*.DotSettings.user
+
+# Temporary / backup files
+*.save
